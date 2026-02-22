@@ -1,0 +1,70 @@
+﻿/* ===== LANDING PAGE ===== */
+
+
+
+.landing-container {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+}
+
+.brand-title {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.brand-subtitle {
+    color: #9ca3af;
+    font-size: 1.1rem;
+}
+
+/* Cards */
+.action-card {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .action-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+    }
+
+    .action-card .icon {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+
+    .action-card h4 {
+        margin-top: 10px;
+    }
+
+    .action-card p {
+        color: #9ca3af;
+        font-size: 0.95rem;
+    }
+
+    .action-card.dark {
+        background: #020617;
+    }
+
+/* Inputs */
+.form-control {
+    background: #020617;
+    border: 1px solid #1f2937;
+    color: #e5e7eb;
+}
+
+    .form-control::placeholder {
+        color: #6b7280;
+    }
+
+    .form-control:focus {
+        background: #020617;
+        color: #fff;
+        border-color: #3b82f6;
+        box-shadow: none;
+    }

@@ -1,0 +1,54 @@
+﻿@* Chat UI Partial *@
+<link href="~/css/chat.css" rel="stylesheet" />
+<div class="chat">
+    <div class="chat-header">
+        💬 Room Chat
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+        <!-- Messages appear here -->
+    </div>
+
+    <div class="chat-input">
+        <input type="text"
+               id="chatInput"
+               placeholder="Type a message..."
+               autocomplete="off" />
+        <button id="sendChatBtn">Send</button>
+    </div>
+</div>
+
+
+<script>
+    const chatInput = document.getElementById("chatInput");
+    const chatMessages = document.getElementById("chatMessages");
+    const sendChatBtn = document.getElementById("sendChatBtn");
+
+    sendChatBtn.onclick = sendMessage;
+
+    chatInput.addEventListener("keydown", e => {
+        if (e.key === "Enter") sendMessage();
+    });
+
+    function sendMessage() {
+        const msg = chatInput.value.trim();
+        if (!msg) return;
+
+        addMessage(msg, "self");
+        connection.invoke("SendMessage", roomId, msg);
+        chatInput.value = "";
+    }
+
+    connection.on("ReceiveMessage", message => {
+        addMessage(message, "other");
+    });
+
+    function addMessage(text, type) {
+        const div = document.createElement("div");
+        div.className = `chat-message ${type}`;
+        div.textContent = text;
+
+        chatMessages.appendChild(div);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+</script>

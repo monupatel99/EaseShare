@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "LiveShare";
+}
+<link href="~/css/index.css" rel="stylesheet" />
+<div class="landing-container">
+    <div class="text-center mb-5">
+        <h1 class="brand-title">LiveShare</h1>
+        <p class="brand-subtitle">
+            Real-time collaborative code editor
+        </p>
+    </div>
+
+    <div class="row justify-content-center g-4">
+
+        <!-- CREATE ROOM CARD -->
+        <div class="col-md-4">
+            <div class="card action-card">
+                <div class="card-body text-center">
+                    <div class="icon">➕</div>
+                    <h4>Create New Room</h4>
+                    <p>Start a new collaborative coding session</p>
+
+                    <a asp-controller="Room"
+                       asp-action="CreateRoom"
+                       class="btn btn-outline-light w-100">
+                        Create Room
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- JOIN ROOM CARD -->
+        <div class="col-md-4">
+            <div class="card action-card dark">
+                <div class="card-body text-center">
+                    <div class="icon">🔑</div>
+                    <h4>Join Existing Room</h4>
+                    <p>Enter a room ID to join collaboration</p>
+
+                    <form asp-controller="Room" asp-action="JoinRoom" method="post">
+                        <input type="text"
+                               name="roomId"
+                               class="form-control mb-3"
+                               placeholder="Enter Room ID"
+                               required />
+
+                        <button type="submit" class="btn btn-outline-light w-100">
+                            Join Room
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

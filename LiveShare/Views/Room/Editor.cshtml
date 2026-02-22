@@ -1,0 +1,93 @@
+﻿@{
+    ViewBag.Title = "Code Editor";
+}
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+<script src="https://unpkg.com/monaco-editor@0.45.0/min/vs/loader.js"></script>
+<link href="~/css/editor.css" rel="stylesheet" />
+<script src="~/js/editor.js"></script>
+
+<div>
+    <div class="row g-0">
+
+        <!-- EDITOR -->
+        <div class="col-md-12 p-0" id="editorCol">
+            <div id="editor" style="height:85vh;"></div>
+        </div>
+
+     @*    <!-- SLIDING CHAT -->
+        <div class="col-md-3 p-0 chat-slider" id="chatCol">
+            @Html.Partial("_ChatPartial")
+        </div> *@
+
+    </div>
+</div>
+
+
+
+
+<script>
+
+
+    const roomId = "@ViewBag.RoomId";
+
+    let editor;
+    let isRemoteUpdate = false;
+
+    // 1️⃣ Create SignalR connection (DO NOT start yet)
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/codehub")
+        .build();
+
+    // 2️⃣ Setup ReceiveCode handler FIRST
+    connection.on("ReceiveCode", function (code) {
+        console.log("ReceiveCode connected");
+
+        if (!editor) {
+            console.warn("Editor not ready yet");
+            return;
+        }
+
+        isRemoteUpdate = true;
+        editor.setValue(code);
+        isRemoteUpdate = false;
+
+        console.log("ReceiveCode end");
+    });
+
+    // 3️⃣ Load Monaco
+    require.config({
+        paths: { vs: 'https://unpkg.com/monaco-editor@0.45.0/min/vs' }
+    });
+
+    require(['vs/editor/editor.main'], async function () {
+
+        console.log("Editor start connected");
+
+        // ✅ STEP 1: Initialize editor
+        editor = monaco.editor.create(
+            document.getElementById('editor'),
+            {
+                value: '',
+                language: 'csharp',
+                theme: 'vs-dark'
+            }
+        );
+
+        console.log("Editor end connected");
+
+        // ✅ STEP 2: Start SignalR
+        await connection.start();
+        console.log("SignalR connected");
+
+        // ✅ STEP 3: Join room
+        await connection.invoke("JoinRoom", roomId);
+        console.log("Joined room:", roomId);
+
+        // 4️⃣ Send updates
+        editor.onDidChangeModelContent(function () {
+            if (isRemoteUpdate) return;
+            connection.invoke("UpdateCode", roomId, editor.getValue());
+        });
+    });
+</script>

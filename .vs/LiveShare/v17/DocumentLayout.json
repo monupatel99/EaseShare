@@ -1,0 +1,469 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\views\\room\\editor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\views\\room\\editor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\wwwroot\\js\\editor.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\wwwroot\\js\\editor.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\wwwroot\\css\\editor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\wwwroot\\css\\editor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\services\\service\\roomcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\services\\service\\roomcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\hub\\codehub .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\hub\\codehub .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\models\\coderoom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\models\\coderoom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\services\\iservice\\iroomcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\services\\iservice\\iroomcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\dal\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\dal\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\dal\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\dal\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\models\\roomstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\models\\roomstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\dal\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\dal\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\dal\\entity\\roomrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\dal\\entity\\roomrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\dal\\entity\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\dal\\entity\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\wwwroot\\css\\header.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\wwwroot\\css\\header.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\wwwroot\\css\\chat.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\wwwroot\\css\\chat.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\views\\shared\\_chatpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\views\\shared\\_chatpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|d:\\projects\\reactdotnetcrud\\liveshare\\liveshare\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD388E84-079B-4272-A40D-D05AF0452080}|LiveShare\\LiveShare.csproj|solutionrelative:liveshare\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Editor.cshtml",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Views\\Room\\Editor.cshtml",
+              "RelativeDocumentMoniker": "LiveShare\\Views\\Room\\Editor.cshtml",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Views\\Room\\Editor.cshtml",
+              "RelativeToolTip": "LiveShare\\Views\\Room\\Editor.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-05T15:35:21.476Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LiveShare\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LiveShare\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACEAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-05T15:36:02.418Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.css",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\css\\Index.css",
+              "RelativeDocumentMoniker": "LiveShare\\wwwroot\\css\\Index.css",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\css\\Index.css",
+              "RelativeToolTip": "LiveShare\\wwwroot\\css\\Index.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-07T12:04:52.548Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRoomCodeService.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Services\\IService\\IRoomCodeService.cs",
+              "RelativeDocumentMoniker": "LiveShare\\Services\\IService\\IRoomCodeService.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Services\\IService\\IRoomCodeService.cs",
+              "RelativeToolTip": "LiveShare\\Services\\IService\\IRoomCodeService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAwwA0AAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T12:29:48.935Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoomCodeService.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Services\\Service\\RoomCodeService.cs",
+              "RelativeDocumentMoniker": "LiveShare\\Services\\Service\\RoomCodeService.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Services\\Service\\RoomCodeService.cs",
+              "RelativeToolTip": "LiveShare\\Services\\Service\\RoomCodeService.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAADwvx4AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T12:30:20.932Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CodeHub .cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Hub\\CodeHub .cs",
+              "RelativeDocumentMoniker": "LiveShare\\Hub\\CodeHub .cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Hub\\CodeHub .cs",
+              "RelativeToolTip": "LiveShare\\Hub\\CodeHub .cs",
+              "ViewState": "AQIAABEAAAAAAAAAAADwvxoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:30:16.356Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\Repository\\IRepository.cs",
+              "RelativeDocumentMoniker": "LiveShare\\DAL\\Repository\\IRepository.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\Repository\\IRepository.cs",
+              "RelativeToolTip": "LiveShare\\DAL\\Repository\\IRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAwwAQAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:27:35.173Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoomController.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Controllers\\RoomController.cs",
+              "RelativeDocumentMoniker": "LiveShare\\Controllers\\RoomController.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Controllers\\RoomController.cs",
+              "RelativeToolTip": "LiveShare\\Controllers\\RoomController.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAAA8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:31:00.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CodeRoom.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Models\\CodeRoom.cs",
+              "RelativeDocumentMoniker": "LiveShare\\Models\\CodeRoom.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Models\\CodeRoom.cs",
+              "RelativeToolTip": "LiveShare\\Models\\CodeRoom.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAwwAQAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:31:51.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LiveShare\\DAL\\AppDbContext.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "LiveShare\\DAL\\AppDbContext.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAkwAoAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T12:41:39.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Program.cs",
+              "RelativeDocumentMoniker": "LiveShare\\Program.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Program.cs",
+              "RelativeToolTip": "LiveShare\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:29:28.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LiveShare\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LiveShare\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAABeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T12:11:17.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Editor.css",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\css\\Editor.css",
+              "RelativeDocumentMoniker": "LiveShare\\wwwroot\\css\\Editor.css",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\css\\Editor.css",
+              "RelativeToolTip": "LiveShare\\wwwroot\\css\\Editor.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-07T10:49:10.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Editor.js",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\js\\Editor.js",
+              "RelativeDocumentMoniker": "LiveShare\\wwwroot\\js\\Editor.js",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\js\\Editor.js",
+              "RelativeToolTip": "LiveShare\\wwwroot\\js\\Editor.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-07T11:19:47.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoomStore.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Models\\RoomStore.cs",
+              "RelativeDocumentMoniker": "LiveShare\\Models\\RoomStore.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Models\\RoomStore.cs",
+              "RelativeToolTip": "LiveShare\\Models\\RoomStore.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:32:45.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\Repository\\Repository.cs",
+              "RelativeDocumentMoniker": "LiveShare\\DAL\\Repository\\Repository.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\Repository\\Repository.cs",
+              "RelativeToolTip": "LiveShare\\DAL\\Repository\\Repository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAwwBEAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:26:36.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "LiveShare\\DAL\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "LiveShare\\DAL\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAUAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:33:04.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\appsettings.json",
+              "RelativeDocumentMoniker": "LiveShare\\appsettings.json",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\appsettings.json",
+              "RelativeToolTip": "LiveShare\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-08T12:39:19.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RoomRepo.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\Entity\\RoomRepo.cs",
+              "RelativeDocumentMoniker": "LiveShare\\DAL\\Entity\\RoomRepo.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\Entity\\RoomRepo.cs",
+              "RelativeToolTip": "LiveShare\\DAL\\Entity\\RoomRepo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAwwAYAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:49:47.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\Entity\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "LiveShare\\DAL\\Entity\\BaseEntity.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\DAL\\Entity\\BaseEntity.cs",
+              "RelativeToolTip": "LiveShare\\DAL\\Entity\\BaseEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:51:52.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Header.css",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\css\\Header.css",
+              "RelativeDocumentMoniker": "LiveShare\\wwwroot\\css\\Header.css",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\css\\Header.css",
+              "RelativeToolTip": "LiveShare\\wwwroot\\css\\Header.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-07T12:39:18.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LiveShare\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LiveShare\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAzwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T13:03:24.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "LiveShare\\wwwroot\\js\\site.js",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "LiveShare\\wwwroot\\js\\site.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-07T11:42:45.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ChatPartial.cshtml",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Views\\Shared\\_ChatPartial.cshtml",
+              "RelativeDocumentMoniker": "LiveShare\\Views\\Shared\\_ChatPartial.cshtml",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Views\\Shared\\_ChatPartial.cshtml",
+              "RelativeToolTip": "LiveShare\\Views\\Shared\\_ChatPartial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T10:40:24.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "LiveShare\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "LiveShare\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:42:26.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Chat.css",
+              "DocumentMoniker": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\css\\Chat.css",
+              "RelativeDocumentMoniker": "LiveShare\\wwwroot\\css\\Chat.css",
+              "ToolTip": "D:\\Projects\\ReactDotnetCrud\\LiveShare\\LiveShare\\wwwroot\\css\\Chat.css",
+              "RelativeToolTip": "LiveShare\\wwwroot\\css\\Chat.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-07T10:36:29.695Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

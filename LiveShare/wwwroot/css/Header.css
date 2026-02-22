@@ -1,0 +1,14 @@
+﻿.custom-navbar {
+    background-color: #0f172a; /* grey */
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link {
+    color: #fff !important; /* navy blue */
+    font-weight: 500;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #fff !important;
+    text-decoration: underline;
+}
